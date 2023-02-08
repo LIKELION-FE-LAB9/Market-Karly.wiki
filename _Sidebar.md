@@ -27,7 +27,7 @@
 
 - [Sprint#1](https://github.com/LIKELION-FE-LAB9/Market-Karly/wiki/sprint%231)
 - [Sprint#2](https://github.com/LIKELION-FE-LAB9/Market-Karly/wiki/sprint%232)
-- [Sprint#3](https://github.com/LIKELION-FE-LAB9/Market-Karly/wiki/sprint%232)
+- [Sprint#3](https://github.com/LIKELION-FE-LAB9/Market-Karly/wiki/sprint%233)
 
 </details>
 
