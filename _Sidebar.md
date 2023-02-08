@@ -25,9 +25,9 @@
 <details>
   <summary>🙋‍♂️ 주간 스프린트 회의</summary>
 
-- [Sprint#1](https://github.com/LIKELION-FE-LAB9/Market-Karly/wiki/sprint#1)
-- [Sprint#2](https://github.com/LIKELION-FE-LAB9/Market-Karly/wiki/sprint#2)
-- [Sprint#3](https://github.com/LIKELION-FE-LAB9/Market-Karly/wiki/sprint#3)
+- [Sprint#1](https://github.com/LIKELION-FE-LAB9/Market-Karly/wiki/sprint%231)
+- [Sprint#2](https://github.com/LIKELION-FE-LAB9/Market-Karly/wiki/sprint%232)
+- [Sprint#3](https://github.com/LIKELION-FE-LAB9/Market-Karly/wiki/sprint%232)
 
 </details>
 
