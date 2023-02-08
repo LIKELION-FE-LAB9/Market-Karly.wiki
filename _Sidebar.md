@@ -1,6 +1,6 @@
 # [Home](https://github.com/LIKELION-FE-LAB9/Market-Karly/wiki)
 
-## [Product Backlog]()
+## [Product Backlog](https://github.com/orgs/LIKELION-FE-LAB9/projects/1/views/1)
 
 ## Progress
 <details>
@@ -25,9 +25,9 @@
 <details>
   <summary>🙋‍♂️ 주간 스프린트 회의</summary>
 
-- [Sprint#1](./Sprint/sprint%231.md)
-- [Sprint#2](./Sprint/sprint%232.md)
-- [Sprint#3](./Sprint/sprint%233.md)
+- [Sprint#1](https://github.com/LIKELION-FE-LAB9/Market-Karly/wiki/sprint#1)
+- [Sprint#2](https://github.com/LIKELION-FE-LAB9/Market-Karly/wiki/sprint#2)
+- [Sprint#3](https://github.com/LIKELION-FE-LAB9/Market-Karly/wiki/sprint#3)
 
 </details>
 
