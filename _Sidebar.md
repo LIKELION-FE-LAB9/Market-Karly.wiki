@@ -31,16 +31,7 @@
 
 </details>
 
-<details>
-  <summary>🤦‍♂️ 주간 스프린트 회고</summary>
-
-- [Sprint#1]()
-- [Sprint#2]()
-- [Sprint#3]()
-
-</details>
-
 ## Ground Rule
 
-- [커밋 컨벤션](https://github.com/LIKELION-FE-LAB9/Market-Karly/wiki/coding-convention)
-- [코딩 컨벤션](-)
+- [커밋 컨벤션](https://github.com/LIKELION-FE-LAB9/Market-Karly/wiki/commit-convention)
+- [코딩 컨벤션](https://github.com/LIKELION-FE-LAB9/Market-Karly/wiki/coding-convention)
